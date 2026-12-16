@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meteo App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <h1>Meteo App</h1>
+    <p class="sottotitolo">Condizioni attuali e previsioni a 5 giorni per qualsiasi città.</p>
+
+    <form id="form" autocomplete="off">
+      <label for="citta" class="solo-lettori">Nome della città</label>
+      <input id="citta" name="citta" type="text" placeholder="Es. Imola" required>
+      <button id="cerca" type="submit">Cerca</button>
+    </form>
+
+    <p id="stato" role="status" aria-live="polite" hidden></p>
+    <div id="risultato"></div>
+  </main>
+
+  <footer>
+    Dati meteo da <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0)
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
